@@ -20,5 +20,7 @@ Scope:
 ![](https://github.com/naelolaiz/esp32_wifiAP_httpServer_signalGenerator/blob/master/doc/scope_default_triangle_415Hz.png)
 ![](https://github.com/naelolaiz/esp32_wifiAP_httpServer_signalGenerator/blob/master/doc/scope_sine_1Khz.png)
 ## Working on the new GUI
-Added separated controls for the two channel registers. TODO: add sweep controls.
+Added separated controls for the two channel registers.
 ![](https://github.com/naelolaiz/esp32_wifiAP_httpServer_signalGenerator/blob/master/doc/new_controls_two_channel_registers.png)
+Sweep controls (not connected yet)
+![](https://github.com/naelolaiz/esp32_wifiAP_httpServer_signalGenerator/blob/master/doc/new_ui_with_sweep_control.png)
